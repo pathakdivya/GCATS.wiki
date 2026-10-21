@@ -50,6 +50,11 @@ question can be customized in Configuration.
 
 <img width="660" height="450" alt="controls" src="https://github.com/user-attachments/assets/72830c74-fdee-4bf6-ad6a-a868826ad183" />
 
+Recommended holding style during rating (Choose based on Handedness or Comfort)
+
+<img width="1200" height="330" alt="Xbox Controller Grip Tutorial" src="https://github.com/user-attachments/assets/d2bb7b84-18a8-4be5-81c8-a08b622c505d" />
+
+
 7. **Dead-zone** — measure the resting stick position and jitter.
 
 <table width="100%">
