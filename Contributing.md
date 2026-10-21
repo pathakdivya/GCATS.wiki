@@ -1,5 +1,5 @@
 Install dependencies with `pip install -r requirements.txt`, keep changes
-focused, and do not commit generated data, caches, logs, or secrets.
+focused, and do not commit generated data, caches, logs, passwords or secrets.
 
 For Python changes, run:
 
