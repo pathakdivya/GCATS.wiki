@@ -1,6 +1,7 @@
 **Welcome to the GCATS wiki!**
 
-<img width="256" height="256" alt="gcats-logo" src="https://github.com/pathakdivya/GCATS/blob/main/gcats-logo.svg" />
+<img width="512" height="256" alt="GCATS_A3_poster_2" src="https://github.com/user-attachments/assets/854eb861-0a49-4883-9856-aafb7c538c21" />
+
 
 **GCATS (Gamepad-based Continuous Affect Tracing System)** captures
 self-reported affective ratings on a dual-axis valence-arousal grid using a
