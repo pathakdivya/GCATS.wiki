@@ -1,5 +1,4 @@
-
-<img width="256" height="256" alt="gcats-logo" src="https://github.com/pathakdivya/GCATS/blob/main/gcats-logo.svg" />
+Wiki Pages! 
 
 - [[Installation-and-Launch]]
 - [[Running-a-Session]]
