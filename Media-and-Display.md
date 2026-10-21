@@ -1,5 +1,3 @@
-# Media and Display
-
 Images, videos, and audio files can be mixed in one session.
 
 ### Images
