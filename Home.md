@@ -1,5 +1,5 @@
 
-<img width="2000" height="700" alt="GCATS_A3_poster_2" src="https://github.com/user-attachments/assets/854eb861-0a49-4883-9856-aafb7c538c21" />
+<img width="2000" height="500" alt="GCATS_A3_poster_2" src="https://github.com/user-attachments/assets/854eb861-0a49-4883-9856-aafb7c538c21" />
 
 **Welcome to the GCATS wiki!** 
 
