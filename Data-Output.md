@@ -1,3 +1,10 @@
+
+<img width="660" height="450" alt="ThankYou" src="https://github.com/user-attachments/assets/92b296d7-a78c-4d2a-b96a-4725f617964d" />
+
+
+<img width="660" height="450" alt="SessionEnd" src="https://github.com/user-attachments/assets/556e06b4-4d47-4fc0-8014-df4f31b31472" />
+
+
 Each session writes three files in `data/`:
 
 ```text
